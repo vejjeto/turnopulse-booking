@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/vejjeto/turnopulse-booking/actions/workflows/ci.yml/badge.svg)](https://github.com/vejjeto/turnopulse-booking/actions/workflows/ci.yml)
 
+![Vista previa de TurnoPulse Booking en modo oscuro](./docs/preview.png)
+
 **TurnoPulse Booking** es un Micro-SaaS comercial de reservas multi-profesional y reducción de ausentismo (*anti-no-show*) por WhatsApp diseñado para barberías, clínicas, spas y coaches.
 
 Permite publicar un enlace móvil de reserva en 3 pasos sin fricción ni registro (`/b/barberia-nova`), garantiza **cero doble-reservas** mediante bloqueo transaccional e índice único parcial en SQLite, calcula montos en **centavos enteros** sin errores de punto flotante, genera invitaciones estándar RFC 5545 (`.ics`) y dispara recordatorios personalizados por WhatsApp (`wa.me`) en un clic.
